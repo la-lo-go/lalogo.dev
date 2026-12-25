@@ -4,7 +4,7 @@ slug: falafel
 notionId: 2352eea6-fcfc-42df-9ec0-2423b35d42d0
 tags: []
 createdAt: 2023-02-13T14:52:00.000Z
-updatedAt: 2023-02-13T16:53:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./98cffe1a-24c9-4d12-9060-ebdad8a1a7e7.jpg
 ---
 

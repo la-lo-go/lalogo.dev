@@ -4,7 +4,7 @@ slug: ciabatta-en-air-fryer
 notionId: 112ae47e-fcdf-4708-a80d-777b096264ee
 tags: []
 createdAt: 2023-09-04T14:17:00.000Z
-updatedAt: 2023-09-25T08:54:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./980608ec-7576-4a7f-98d6-587dd76540a3.jpg
 ---
 

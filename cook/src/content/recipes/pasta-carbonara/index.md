@@ -4,7 +4,7 @@ slug: pasta-carbonara
 notionId: 8475de2c-4f55-442e-b158-0ff3983086ce
 tags: []
 createdAt: 2022-04-23T16:23:00.000Z
-updatedAt: 2023-02-05T21:40:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./8ef9b76e-5ebb-4e0d-a2a3-0cc5feb99821.jpg
 ---
 

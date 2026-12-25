@@ -4,7 +4,7 @@ slug: pastas-de-nata
 notionId: 433d5af8-fcc7-4fb4-923b-f4b76fb6608f
 tags: []
 createdAt: 2023-02-05T22:02:00.000Z
-updatedAt: 2023-02-05T22:07:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./58372db7-cdbc-4135-a4cf-adc293af8ecf.jpg
 ---
 

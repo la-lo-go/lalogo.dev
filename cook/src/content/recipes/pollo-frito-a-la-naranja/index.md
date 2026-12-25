@@ -4,7 +4,7 @@ slug: pollo-frito-a-la-naranja
 notionId: b9a91414-56b8-47a2-962d-97008e9a0fb7
 tags: []
 createdAt: 2022-11-14T19:27:00.000Z
-updatedAt: 2023-02-05T22:34:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./3f79a368-f674-4fb9-8624-c77ec976ab7d.jpg
 ---
 

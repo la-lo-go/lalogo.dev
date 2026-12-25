@@ -4,7 +4,7 @@ slug: brownies
 notionId: 7139e9e8-a050-4f83-a4b7-d1e970f76b34
 tags: []
 createdAt: 2022-04-23T16:25:00.000Z
-updatedAt: 2024-10-29T23:17:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./b08dacaa-88e6-4163-8ec9-1160dec70cdd.jpg
 ---
 

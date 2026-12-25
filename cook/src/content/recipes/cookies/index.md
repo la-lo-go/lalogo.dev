@@ -4,7 +4,7 @@ slug: cookies
 notionId: 10de1825-a546-8023-8e14-d2521a58a6b5
 tags: []
 createdAt: 2024-09-26T16:04:00.000Z
-updatedAt: 2026-04-18T14:13:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 servings: 10
 cover: ./12f93ae9-e85b-40c0-9416-196157705192.jpg
 ---

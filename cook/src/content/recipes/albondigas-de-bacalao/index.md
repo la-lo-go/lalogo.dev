@@ -4,7 +4,7 @@ slug: albondigas-de-bacalao
 notionId: 0fd8b79b-f309-4ab0-a23d-296189901733
 tags: []
 createdAt: 2022-08-18T07:09:00.000Z
-updatedAt: 2026-01-20T20:47:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./cc1a3eb3-f918-4f98-a7e2-ff36b4efcfeb.jpg
 ---
 

@@ -4,7 +4,7 @@ slug: tarta-de-queso-de-pistacho
 notionId: 2d4e1825-a546-808c-9459-f10d3a2ff8f4
 tags: []
 createdAt: 2025-12-25T16:42:00.000Z
-updatedAt: 2025-12-29T10:53:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 time: 20
 servings: 15
 cover: ./5378ec92-8427-42ff-a8bf-e80bb9f561bd.jpg

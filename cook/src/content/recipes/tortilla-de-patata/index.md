@@ -4,7 +4,7 @@ slug: tortilla-de-patata
 notionId: 5ec7644c-68a3-4787-9e59-8f8a9e3e85c8
 tags: []
 createdAt: 2023-08-06T19:43:00.000Z
-updatedAt: 2023-11-08T09:50:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./a43c86de-1daf-4903-944f-10c5ca5f877d.jpg
 ---
 

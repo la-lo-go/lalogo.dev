@@ -4,7 +4,7 @@ slug: arrozcero
 notionId: 366e1825-a546-80ca-a239-c508fc09d96e
 tags: []
 createdAt: 2026-05-20T13:20:00.000Z
-updatedAt: 2026-05-28T11:33:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 time: 30
 servings: 1
 cover: ./0f098b27-b70c-45cd-afc1-16ffc1337ca8.jpg

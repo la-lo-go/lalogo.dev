@@ -4,7 +4,7 @@ slug: pizza-napolitana
 notionId: 87260231-7b63-4af2-90cf-1f5c6146820a
 tags: []
 createdAt: 2022-04-23T12:28:00.000Z
-updatedAt: 2025-04-12T14:21:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./1b4606fa-59f0-491a-a5f3-31401565d27b.jpg
 ---
 

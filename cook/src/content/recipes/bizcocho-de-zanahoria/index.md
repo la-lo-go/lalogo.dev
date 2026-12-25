@@ -4,7 +4,7 @@ slug: bizcocho-de-zanahoria
 notionId: 939661f2-7edd-4c58-8abe-d750260e77c2
 tags: []
 createdAt: 2022-04-23T16:11:00.000Z
-updatedAt: 2024-11-08T22:45:00.000Z
+updatedAt: 2026-12-25T22:02:00.000Z
 cover: ./ec0769db-ebf7-4dd7-ac39-767048490455.jpg
 ---
 
