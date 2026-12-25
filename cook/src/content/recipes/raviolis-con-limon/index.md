@@ -25,6 +25,79 @@ cover: ./35b9de6e-c480-4e69-bbd2-b8c6ee47ffca.jpg
 <details>
 <summary>Receta extra</summary>
 
-## Ingredientes<br><br>### Para los raviolis:<br>- Pasta fresca para raviolis (o láminas de pasta)<br>- 250g ricotta fresca<br>- Ralladura de 1 limón<br>- 50g grana padano rallado<br>- Pimienta negra recién molida<br>- Sal al gusto<br><br>### Para la crema de limón y orégano:<br>- 200ml nata líquida (35% grasa)<br>- 1/2 cucharadita orégano seco<br>- Ralladura de 1 limón<br>- 1 cucharada miel<br>- Sal y pimienta blanca al gusto<br><br>### Para el emplatado:<br>- Grana padano extra para rallar<br>- Ralladura de limón fresca<br>- Aceite de oliva virgen extra<br>- Pimienta negra recién molida<br>- Perejil fresco picado (opcional)<br><br>## Preparación<br><br>### 1. Preparar el relleno:<br>- Mezcla la ricotta con la ralladura de limón y el grana padano<br>- Sazona con sal y pimienta al gusto<br>- Reserva en frío<br><br>### 2. Hacer los raviolis:<br>- Extiende las láminas de pasta<br>- Coloca cucharaditas del relleno dejando espacio entre ellas<br>- Cubre con otra lámina y sella bien los bordes<br>- Corta los raviolis y reserva sobre papel enharinado<br><br>### 3. Preparar la crema:<br>- En una sartén, reduce la nata a fuego medio-bajo (3-4 minutos)<br>- Cuando empiece a espesar, añade el orégano seco<br>- Deja infusionar 2-3 minutos removiendo suavemente<br>- Incorpora la miel y la ralladura de limón<br>- Sazona con sal y pimienta blanca<br>- Mantén caliente a fuego mínimo<br><br>### 4. Cocinar los raviolis:<br>- Hierve agua con sal abundante<br>- Cocina los raviolis hasta que floten (2-3 minutos)<br>- Guarda 1/2 taza del agua de cocción antes de escurrir<br>- Escurre bien los raviolis<br><br>### 5. Saltear y terminar:<br>- En una sartén grande, calienta un chorrito de aceite de oliva<br>- Saltea los raviolis 1-2 minutos con cuidado<br>- Si están secos, añade una cucharada del agua de cocción<br><br>### 6. Emplatar:<br>- Coloca un charco de crema en el centro del plato<br>- Dispone 4-5 raviolis encima, ligeramente superpuestos<br>- Vierte más crema por encima<br>- Ralla grana padano generosamente<br>- Añade ralladura de limón fresca<br>- Espolvorea perejil picado<br>- Termina con pimienta negra recién molida<br>- Un hilo de aceite de oliva al final<br><br>## Consejos:<br>- Sirve inmediatamente mientras está caliente<br>- No sobrecargues el plato, menos es más<br>- La crema debe cubrir pero no ahogar los raviolis<br>- Prueba la crema antes de servir y ajusta sal/acidez<br><br>\*\*Tiempo total:\*\* 45 minutos  <br>\*\*Raciones:\*\* 4 personas
+## Ingredientes
+
+### Para los raviolis:
+- Pasta fresca para raviolis (o láminas de pasta)
+- 250g ricotta fresca
+- Ralladura de 1 limón
+- 50g grana padano rallado
+- Pimienta negra recién molida
+- Sal al gusto
+
+### Para la crema de limón y orégano:
+- 200ml nata líquida (35% grasa)
+- 1/2 cucharadita orégano seco
+- Ralladura de 1 limón
+- 1 cucharada miel
+- Sal y pimienta blanca al gusto
+
+### Para el emplatado:
+- Grana padano extra para rallar
+- Ralladura de limón fresca
+- Aceite de oliva virgen extra
+- Pimienta negra recién molida
+- Perejil fresco picado (opcional)
+
+## Preparación
+
+### 1. Preparar el relleno:
+- Mezcla la ricotta con la ralladura de limón y el grana padano
+- Sazona con sal y pimienta al gusto
+- Reserva en frío
+
+### 2. Hacer los raviolis:
+- Extiende las láminas de pasta
+- Coloca cucharaditas del relleno dejando espacio entre ellas
+- Cubre con otra lámina y sella bien los bordes
+- Corta los raviolis y reserva sobre papel enharinado
+
+### 3. Preparar la crema:
+- En una sartén, reduce la nata a fuego medio-bajo (3-4 minutos)
+- Cuando empiece a espesar, añade el orégano seco
+- Deja infusionar 2-3 minutos removiendo suavemente
+- Incorpora la miel y la ralladura de limón
+- Sazona con sal y pimienta blanca
+- Mantén caliente a fuego mínimo
+
+### 4. Cocinar los raviolis:
+- Hierve agua con sal abundante
+- Cocina los raviolis hasta que floten (2-3 minutos)
+- Guarda 1/2 taza del agua de cocción antes de escurrir
+- Escurre bien los raviolis
+
+### 5. Saltear y terminar:
+- En una sartén grande, calienta un chorrito de aceite de oliva
+- Saltea los raviolis 1-2 minutos con cuidado
+- Si están secos, añade una cucharada del agua de cocción
+
+### 6. Emplatar:
+- Coloca un charco de crema en el centro del plato
+- Dispone 4-5 raviolis encima, ligeramente superpuestos
+- Vierte más crema por encima
+- Ralla grana padano generosamente
+- Añade ralladura de limón fresca
+- Espolvorea perejil picado
+- Termina con pimienta negra recién molida
+- Un hilo de aceite de oliva al final
+
+## Consejos:
+- Sirve inmediatamente mientras está caliente
+- No sobrecargues el plato, menos es más
+- La crema debe cubrir pero no ahogar los raviolis
+- Prueba la crema antes de servir y ajusta sal/acidez
+
+\*\*Tiempo total:\*\* 45 minutos  
+\*\*Raciones:\*\* 4 personas
 
 </details>
